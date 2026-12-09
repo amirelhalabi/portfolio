@@ -18,8 +18,21 @@ export const products = [
     tech: ["React 19", "TypeScript", "Electron", "Express", "SQLite", "Expo", "MCP", "Fly.io", "Vercel"],
     features: [
       "Ran the product end to end: competitor research, roadmap and sprint backlog, 69 feature specs, release notes, bilingual EN/AR landing page and lead lists.",
-      "Gave AI assistants secure, privacy-aware access to shop data: per-shop keys, a read-only MCP server and a ChatGPT plugin with expected-behavior and edge-case tests.",
       "Spec-driven development with Claude Code agents for backend, database, DevOps, Electron and frontend work."
+    ],
+    architecture: [
+      "Two products, one codebase: an offline-first desktop app (local SQLite, keeps selling with no internet or power) and an online multi-tenant web app.",
+      "Each shop gets its own subdomain, with DNS created automatically when the shop is provisioned.",
+      "Strict tenant isolation: every record is scoped to its shop, enforced in code and checked in CI.",
+      "License keys unlock the desktop app; web shops run on subscriptions (active, grace, read-only) managed from a super-admin control plane.",
+      "Invite-only sign-up with single-use tokens.",
+      "Inventory with barcodes and IMEI/serial tracking; WhatsApp messages through the Meta Cloud API."
+    ],
+    inProgress: [
+      "ChatGPT app: shop owners ask ChatGPT about their own sales, debts and balances (read-only).",
+      "MCP connector with per-shop support API keys, so Claude can read a shop's data to help with support; writes refused by design.",
+      "Mobile app for iPhone and Android (Android builds in testing).",
+      "Self-serve free trial and a full Arabic interface."
     ]
   },
   {
@@ -38,9 +51,21 @@ export const products = [
     description: "Booking platform for manicure, pedicure and wellness salons, starting in Lebanon (English/Arabic, USD/LBP). An LLM agent books, reschedules and cancels appointments over WhatsApp in Arabic, English and Arabizi.",
     tech: ["Next.js 16", "React 19", "Supabase", "PostgreSQL (RLS)", "Vercel AI Gateway", "Claude", "Gemini", "n8n"],
     features: [
-      "Identified the AI use case and wrote the PRD: user roles, 9 modules, 3 phases with “done when” success criteria, and a risk register for LLM errors.",
+      "Identified the AI use case and wrote the PRD: user roles, 9 modules, 3 phases with \u201cdone when\u201d success criteria, and a risk register for LLM errors.",
       "Guarded against hallucinated bookings with server-side availability checks and confirmation before booking.",
       "Kept human oversight via staff handoff, and added model fallback (Claude, Gemini)."
+    ],
+    architecture: [
+      "Multi-tenant Next.js app on Supabase, with row-level security per salon and database tests that block double bookings.",
+      "Public booking link for each salon, in English and Arabic (right-to-left), with prices in USD and LBP.",
+      "Salon dashboard: calendar, point of sale, clients, staff, services, packages, offers, reports and cash till.",
+      "WhatsApp AI assistant with tool calling (list services, find slots, book, reschedule, cancel, hand off to staff), plus a test console for owners.",
+      "Subscriptions and billing through Stripe."
+    ],
+    inProgress: [
+      "AI voice agent that answers the salon's phone calls and books, reschedules or cancels appointments.",
+      "WhatsApp self-onboarding: salons connect their own WhatsApp Business number in a few clicks.",
+      "Loyalty points and automated reminders."
     ]
   }
 ];

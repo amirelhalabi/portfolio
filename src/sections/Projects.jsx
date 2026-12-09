@@ -110,7 +110,7 @@ const Projects = ({ id = 'projects', title = 'Projects', items = [], bg = 'bg-gr
                             <div className="mb-6">
                                 <h4 className="text-sm font-semibold text-gray-400 mb-3 uppercase tracking-wider">Key Features</h4>
                                 <ul className="space-y-2">
-                                    {project.features.slice(0, 3).map((feature, i) => (
+                                    {(project.architecture ? project.features : project.features.slice(0, 3)).map((feature, i) => (
                                         <li key={i} className="flex items-start text-gray-300 text-xs">
                                             <span className="mr-2 text-green-500">▹</span>
                                             {feature}
@@ -118,6 +118,37 @@ const Projects = ({ id = 'projects', title = 'Projects', items = [], bg = 'bg-gr
                                     ))}
                                 </ul>
                             </div>
+
+                            {project.architecture && (
+                                <div className="mb-6">
+                                    <h4 className="text-sm font-semibold text-gray-400 mb-3 uppercase tracking-wider">How It's Built</h4>
+                                    <ul className="space-y-2">
+                                        {project.architecture.map((item, i) => (
+                                            <li key={i} className="flex items-start text-gray-300 text-xs">
+                                                <span className="mr-2 text-blue-400">▹</span>
+                                                {item}
+                                            </li>
+                                        ))}
+                                    </ul>
+                                </div>
+                            )}
+
+                            {project.inProgress && (
+                                <div className="mb-6 rounded-xl border border-amber-500/20 bg-amber-500/5 p-4">
+                                    <h4 className="text-sm font-semibold text-amber-300 mb-3 uppercase tracking-wider flex items-center gap-2">
+                                        <span className="inline-block w-2 h-2 rounded-full bg-amber-400 animate-pulse" aria-hidden="true"></span>
+                                        In Progress
+                                    </h4>
+                                    <ul className="space-y-2">
+                                        {project.inProgress.map((item, i) => (
+                                            <li key={i} className="flex items-start text-gray-300 text-xs">
+                                                <span className="mr-2 text-amber-400">▹</span>
+                                                {item}
+                                            </li>
+                                        ))}
+                                    </ul>
+                                </div>
+                            )}
 
                             <div className="flex flex-wrap gap-2 pt-4 border-t border-white/5 mt-auto">
                                 {project.tech.map((tech) => (
