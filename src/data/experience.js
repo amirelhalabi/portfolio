@@ -1,15 +1,42 @@
 export const experiences = [
     {
+        id: "itg-hetivo",
+        role: "Software Engineer",
+        company: "ITG Holding · assigned to Hetivo",
+        date: "Jun 2026 - Present",
+        description: "Fleet and leasing management SaaS: vehicles, work orders, service plans, leasing contracts, invoicing and a driver mobile app.",
+        tech: ["NestJS", "MongoDB", "React", "Expo", "Azure", "Nx", "Playwright"],
+        achievements: [
+            "Core contributor across backend, front office and mobile.",
+            "Translated Jira requirements into specs, plans and tasks with a cross-functional team (spec-driven development).",
+            "Demoed features such as vehicle archiving to management.",
+            "Worked in an AI-agent delivery workflow (Claude Code agents for specs, code, QA and docs); wrote PR learnings that feed automated review rules."
+        ]
+    },
+    {
+        id: "itg-klareo",
+        role: "Software Engineer",
+        company: "ITG Holding · assigned to Klareo",
+        date: "Dec 2025 - Jun 2026",
+        description: "Delivery management SaaS: orders, tours, sites, drivers and live order tracking for end customers.",
+        tech: ["NestJS", "MongoDB", "React", "Expo", "Maestro", "Playwright"],
+        achievements: [
+            "Built features across legacy microservices and the new Pharos monorepo.",
+            "Delivered site and driver management, React front-office screens and the Expo driver app's navigation and permissions.",
+            "Shipped via CI/CD across dev, staging and UAT, with on-call support."
+        ]
+    },
+    {
         id: "shelvz",
-        role: "Intermediate Backend Developer",
+        role: "Intermediate Full Stack Developer",
         company: "Shelvz",
         date: "Jan 2025 - Jul 2025",
-        description: "Delivered scalable F&B backend system supporting thousands of daily transactions.",
-        tech: ["Java 21", "Spring Boot 3", "MySQL", "Docker", "Kubernetes", "GitLab CI/CD"],
+        description: "Backend and data platform for the consumer-packaged-goods (CPG) industry.",
+        tech: ["Java 21", "Spring Boot 3", "MySQL", "Angular", "n8n", "ChatGPT", "Twilio"],
         achievements: [
-            "Architected RESTful APIs integrated with MySQL for web/mobile.",
-            "Integrated Twilio WhatsApp APIs for real-time notifications.",
-            "Managed CI/CD pipelines and Sentry monitoring."
+            "Built a Generative AI chatbot (n8n + ChatGPT + MySQL) that turns natural-language questions into SQL over inventory data.",
+            "Designed Spring Boot microservices with role-based access control.",
+            "Integrated Twilio WhatsApp APIs for real-time inventory alerts."
         ]
     },
     {

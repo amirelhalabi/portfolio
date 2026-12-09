@@ -1,0 +1,41 @@
+export const products = [
+  {
+    id: "liratek",
+    title: "LiraTek - POS & Money Operations for Phone Shops",
+    role: "Founder · Product & Engineering",
+    type: "Desktop, Web SaaS & Mobile · Dec 2025 - Present",
+    link: "https://liratek.shop",
+    preview: { video: "previews/liratek-demo.mp4", poster: "previews/liratek-cover.jpg", alt: "LiraTek point of sale on desktop and mobile" },
+    screenshots: [
+      { src: "previews/liratek-4.5.jpg", alt: "LiraTek checkout in dollars or lira" },
+      { src: "previews/liratek-8.jpg", alt: "LiraTek OMT and Whish money transfers" },
+      { src: "previews/liratek-14.5.jpg", alt: "LiraTek MTC and Alfa recharges" }
+    ],
+    description: "Point-of-sale and money-operations platform for mobile phone shops in Lebanon. It handles dual USD/LBP cash, OMT and Whish money transfers, MTC and Alfa recharges, customer debts, repairs and daily closing. One codebase ships an offline-first desktop app (built for frequent power and internet cuts), a multi-tenant web SaaS with subscriptions, and a mobile app.",
+    tech: ["React 19", "TypeScript", "Electron", "Express", "SQLite", "Expo", "MCP", "Fly.io", "Vercel"],
+    features: [
+      "Ran the product end to end: competitor research, roadmap and sprint backlog, 69 feature specs, release notes, bilingual EN/AR landing page and lead lists.",
+      "Gave AI assistants secure, privacy-aware access to shop data: per-shop keys, a read-only MCP server and a ChatGPT plugin with expected-behavior and edge-case tests.",
+      "Spec-driven development with Claude Code agents for backend, database, DevOps, Electron and frontend work."
+    ]
+  },
+  {
+    id: "booklyy",
+    title: "Booklyy - Salon Booking SaaS with a WhatsApp AI Agent",
+    role: "Founder · Product & Engineering",
+    type: "Multi-tenant SaaS · Nov 2026 - Present",
+    preview: { poster: "previews/booklyy-booking-mobile.jpg", alt: "Booklyy online booking page in English and Arabic" },
+    screenshots: [
+      { src: "previews/booklyy-assistant.jpg", alt: "Booklyy WhatsApp AI assistant test console" },
+      { src: "previews/booklyy-dashboard.jpg", alt: "Booklyy salon dashboard" },
+      { src: "previews/booklyy-services.jpg", alt: "Booklyy services with USD and LBP prices" }
+    ],
+    description: "Booking platform for manicure, pedicure and wellness salons, starting in Lebanon (English/Arabic, USD/LBP). An LLM agent books, reschedules and cancels appointments over WhatsApp in Arabic, English and Arabizi.",
+    tech: ["Next.js 16", "React 19", "Supabase", "PostgreSQL (RLS)", "Vercel AI Gateway", "Claude", "Gemini", "n8n"],
+    features: [
+      "Identified the AI use case and wrote the PRD: user roles, 9 modules, 3 phases with “done when” success criteria, and a risk register for LLM errors.",
+      "Guarded against hallucinated bookings with server-side availability checks and confirmation before booking.",
+      "Kept human oversight via staff handoff, and added model fallback (Claude, Gemini)."
+    ]
+  }
+];

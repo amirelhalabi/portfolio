@@ -3,6 +3,8 @@ import Hero from './sections/Hero';
 import About from './sections/About';
 import Experience from './sections/Experience';
 import Projects from './sections/Projects';
+import { products } from './data/products';
+import { projects } from './data/projects';
 
 function App() {
   return (
@@ -14,6 +16,7 @@ function App() {
             <a href="#hero" className="hover:text-white transition-colors">Home</a>
             <a href="#about" className="hover:text-white transition-colors">About</a>
             <a href="#experience" className="hover:text-white transition-colors">Experience</a>
+            <a href="#products" className="hover:text-white transition-colors">Products</a>
             <a href="#projects" className="hover:text-white transition-colors">Projects</a>
           </div>
         </div>
@@ -23,7 +26,8 @@ function App() {
         <Hero />
         <About />
         <Experience />
-        <Projects />
+        <Projects id="products" title="Products I Founded" items={products} bg="bg-gray-900" />
+        <Projects id="projects" title="University Projects" items={projects} bg="bg-black" />
       </main>
 
       <footer className="py-8 text-center text-gray-600 text-sm border-t border-white/5">
