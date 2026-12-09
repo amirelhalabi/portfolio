@@ -5,6 +5,9 @@ export const products = [
     role: "Founder · Product & Engineering",
     type: "Desktop, Web SaaS & Mobile · Dec 2025 - Present",
     link: "https://liratek.shop",
+    instagram: "https://www.instagram.com/liratek",
+    logo: "previews/liratek-logo.png",
+    platforms: ["Desktop app · Windows", "Desktop app · macOS", "Web app", "Mobile · Android", "Mobile · iOS"],
     preview: { video: "previews/liratek-demo.mp4", poster: "previews/liratek-cover.jpg", alt: "LiraTek point of sale on desktop and mobile" },
     screenshots: [
       { src: "previews/liratek-4.5.jpg", alt: "LiraTek checkout in dollars or lira" },
@@ -24,6 +27,8 @@ export const products = [
     title: "Booklyy - Salon Booking SaaS with a WhatsApp AI Agent",
     role: "Founder · Product & Engineering",
     type: "Multi-tenant SaaS · Nov 2026 - Present",
+    logo: "previews/booklyy-logo.png",
+    platforms: ["Web app", "Mobile web booking page", "WhatsApp AI assistant"],
     preview: { poster: "previews/booklyy-booking-mobile.jpg", alt: "Booklyy online booking page in English and Arabic" },
     screenshots: [
       { src: "previews/booklyy-assistant.jpg", alt: "Booklyy WhatsApp AI assistant test console" },

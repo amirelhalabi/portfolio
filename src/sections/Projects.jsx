@@ -56,21 +56,52 @@ const Projects = ({ id = 'projects', title = 'Projects', items = [], bg = 'bg-gr
                                 </div>
                             )}
                             <div className="mb-6">
-                                <div className="flex justify-between items-start mb-2">
+                                <div className="flex items-center gap-4 mb-2">
+                                    {project.logo && (
+                                        <img
+                                            src={`${import.meta.env.BASE_URL}${project.logo}`}
+                                            alt={`${project.title.split(' - ')[0]} logo`}
+                                            className="w-12 h-12 rounded-xl shrink-0"
+                                            loading="lazy"
+                                        />
+                                    )}
                                     <h3 className="text-2xl font-bold text-white group-hover:text-green-400 transition-colors">
                                         {project.title}
                                     </h3>
                                 </div>
                                 <p className="text-green-400 font-medium text-sm mb-2">{project.role}</p>
-                                {project.link && (
-                                    <a href={project.link} target="_blank" rel="noopener noreferrer" className="inline-block text-sm text-blue-400 hover:text-blue-300 underline mb-2">
-                                        {project.link.replace('https://', '')}
-                                    </a>
+                                {(project.link || project.instagram) && (
+                                    <div className="flex flex-wrap items-center gap-4 mb-3 text-sm">
+                                        {project.link && (
+                                            <a href={project.link} target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:text-blue-300 underline">
+                                                {project.link.replace('https://', '')}
+                                            </a>
+                                        )}
+                                        {project.instagram && (
+                                            <a href={project.instagram} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-pink-400 hover:text-pink-300">
+                                                <svg aria-hidden="true" viewBox="0 0 24 24" className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" /></svg>
+                                                @{project.instagram.split('/').filter(Boolean).pop()}
+                                            </a>
+                                        )}
+                                    </div>
                                 )}
                                 <span className="text-gray-500 text-xs uppercase tracking-wider border border-white/10 px-2 py-1 rounded">
                                     {project.type}
                                 </span>
                             </div>
+
+                            {project.platforms && (
+                                <div className="mb-5">
+                                    <h4 className="text-sm font-semibold text-gray-400 mb-2 uppercase tracking-wider">Platforms</h4>
+                                    <div className="flex flex-wrap gap-2">
+                                        {project.platforms.map((pl) => (
+                                            <span key={pl} className="text-xs text-green-300 bg-green-500/10 border border-green-500/20 px-2.5 py-1 rounded-full">
+                                                {pl}
+                                            </span>
+                                        ))}
+                                    </div>
+                                </div>
+                            )}
 
                             <p className="text-gray-300 mb-6 text-sm leading-relaxed flex-grow">
                                 {project.description}
